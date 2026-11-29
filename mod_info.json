@@ -1,0 +1,10 @@
+{
+    "id": "explorer_scavengers",
+    "name": "C-Explorer Scavengers",
+    "version": "0.1.0",
+    "description": "Adjusts scavengers to gather less around waypoints. Also introduces the rare Explorer scavengers, which explore ruins and stations and travel around more and have random rare weapons and ships.",
+    "author": "Chrises",
+    "gameVersion": "0.98.5a-RC9",
+    "jars": ["jars/C-RandomizedScavengers.jar"],
+    "modPlugin":"randomizedscavengers.RandomizedScavengersPlugin"
+}

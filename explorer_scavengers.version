@@ -1,0 +1,11 @@
+{
+    "masterVersionFile": "https://raw.githubusercontent.com/Chris3s/c-explorer-scavengers/main/explorer_scavengers.version",
+    "modName": "C-Explorer Scavengers",
+    "modThreadId": 0,
+    "modVersion": {
+        "major": 0,
+        "minor": 1,
+        "patch": 0
+    },
+    "directDownloadURL": "https://github.com/Chris3s/c-explorer-scavengers/releases/download/v0.1.0/C-Explorer-Scavengers-0.1.0.zip"
+}
